@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data - do not commit borrower data
+projects/*/data/raw/*
+projects/*/data/interim/*
+projects/*/data/processed/*
+
+# Allow directory placeholders
+!projects/*/data/raw/.gitkeep
+!projects/*/data/interim/.gitkeep
+!projects/*/data/processed/.gitkeep
+
+# Model files
+*.pkl
+*.joblib
+*.model
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
